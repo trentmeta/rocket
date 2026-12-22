@@ -233,7 +233,8 @@
 <g transform="translate(1100 175)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#30a14e"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#217944" style="animation:ping 15.6s -11.89580s linear infinite"/></g>
 <g transform="translate(1100 195)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#30a14e"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#217944" style="animation:ping 15.6s -11.81570s linear infinite"/></g>
 <g transform="translate(1120 75)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#216e39"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#217944" style="animation:ping 15.6s -12.99646s linear infinite"/></g>
-<g transform="translate(1120 95)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#40c463"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#217944" style="animation:ping 15.6s -12.85378s linear infinite"/></g>
+<g transform="translate(1120 95)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#216e39"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#217944" style="animation:ping 15.6s -12.85378s linear infinite"/></g>
+<g transform="translate(1120 115)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#9be9a8"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#217944" style="animation:ping 15.6s -12.66529s linear infinite"/></g>
 <rect x="1112" y="187" width="16" height="16" rx="3" fill="#9be9a8" style="animation:wake 15.6s -11.75803s linear infinite"/>
 <g class="fly" style="animation-delay:-3.54030s"><rect x="-1.5" y="2.5" width="3" height="3" fill="#217944" style="animation:spark .68s -0.00s infinite"/></g>
 <g class="fly" style="animation-delay:-3.63959s"><rect x="-2.0" y="-15.0" width="4" height="4" fill="#6cce87" style="animation:spark .68s -0.17s infinite"/></g>
