@@ -234,7 +234,7 @@
 <g transform="translate(1100 195)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#26a641"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#83ffa4" style="animation:ping 15.6s -11.81570s linear infinite"/></g>
 <g transform="translate(1120 75)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#39d353"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#83ffa4" style="animation:ping 15.6s -12.99646s linear infinite"/></g>
 <g transform="translate(1120 95)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#39d353"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#83ffa4" style="animation:ping 15.6s -12.85378s linear infinite"/></g>
-<g transform="translate(1120 115)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#0e4429"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#83ffa4" style="animation:ping 15.6s -12.66529s linear infinite"/></g>
+<g transform="translate(1120 115)"><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#26a641"/><rect x="-8" y="-8" width="16" height="16" rx="3" fill="#83ffa4" style="animation:ping 15.6s -12.66529s linear infinite"/></g>
 <rect x="1112" y="187" width="16" height="16" rx="3" fill="#0b7739" style="animation:wake 15.6s -11.75803s linear infinite"/>
 <g class="fly" style="animation-delay:-3.54030s"><rect x="-1.5" y="2.5" width="3" height="3" fill="#83ffa4" style="animation:spark .68s -0.00s infinite"/></g>
 <g class="fly" style="animation-delay:-3.63959s"><rect x="-2.0" y="-15.0" width="4" height="4" fill="#24c362" style="animation:spark .68s -0.17s infinite"/></g>
